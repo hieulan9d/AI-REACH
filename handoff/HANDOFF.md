@@ -8,8 +8,8 @@
 
 - **AI vừa làm việc:** Antigravity
 - **AI đề xuất tiếp theo:** Antigravity / GPT / Claude (tùy quota còn lại)
-- **Thời điểm cập nhật:** 2026-12-20 14:12 (+07:00)
-- **Trạng thái phiên:** Đã hoàn tất đăng nhập cả 5 profile Brave (`acc1`, `acc2`, `acc3`, `social-global`, `social-cn`); chờ xác nhận commit/push Git và chạy thử link/media thực tế
+- **Thời điểm cập nhật:** 2026-12-20 14:13 (+07:00)
+- **Trạng thái phiên:** Đã đăng nhập xong cả 5 profile Brave và đẩy bản khởi tạo (`e612744`) lên `https://github.com/hieulan9d/AI-REACH` (`origin/main`)
 
 ---
 
@@ -35,7 +35,7 @@ Hoàn thiện vận hành dự án **AI Reach**:
 ## 4. Thay đổi file & trạng thái Git
 
 - **Repo `agent-reach/`:** Sạch (`main...origin/main`, không chỉnh sửa upstream).
-- **Repo gốc `d:\dự án antigravity\AI reach`:** Đã `git init -b main` + gắn `origin` (`https://github.com/hieulan9d/AI-REACH.git`). Chưa commit/push (chờ người dùng xác nhận `user.name`/`user.email` và chế độ Public/Private).
+- **Repo gốc `d:\dự án antigravity\AI reach`:** Đã cấu hình local `user.name = hieulan9d`, `user.email = hieulan9d@users.noreply.github.com`, commit và push lên `origin/main` (`https://github.com/hieulan9d/AI-REACH.git`). Working tree sạch.
 - **File vừa thêm/cập nhật thêm ở phiên này:**
   - `.agents/skills/gemini-web-vision/scripts/brave_gemini.py` (chặn xoay vòng nhầm sang `social-*`)
   - `launchers/4_them_tai_khoan_gemini.bat`
@@ -45,8 +45,8 @@ Hoàn thiện vận hành dự án **AI Reach**:
 
 ## 5. Bước tiếp theo chính xác (Next Exact Step)
 
-1. Nhận xác nhận `git user.name` / `user.email` (vd: `hieulan9d` + `hieulan9d@users.noreply.github.com`) và xác nhận đẩy lên `origin main` (`https://github.com/hieulan9d/AI-REACH`, khuyên chuyển sang **Private** trước khi lưu ghi chú cá nhân vào `vault/`), sau đó chạy `git add .`, `git commit`, `git push -u origin main`.
-2. Chạy kiểm chứng thực tế end-to-end với 1 link mạng xã hội (từ `social-global` hoặc `social-cn`) và/hoặc 1 ảnh/video mẫu (qua `gemini-web-vision` trên `acc1`/`acc2`/`acc3`).
+1. Chạy kiểm chứng thực tế end-to-end với 1 link mạng xã hội (từ `social-global` hoặc `social-cn`) và/hoặc 1 ảnh/video mẫu (qua `gemini-web-vision` trên `acc1`/`acc2`/`acc3`), kiểm tra lưu vào `vault/`, `search` và `export-excel`.
+2. Đảm bảo chuyển repo `https://github.com/hieulan9d/AI-REACH` sang **Private** trên GitHub trước khi đẩy ghi chú nghiên cứu cá nhân trong `vault/`.
 3. Khi người dùng sẵn sàng, đăng nhập bổ sung Instagram & Threads vào `social-global`.
 
 ---

@@ -10,7 +10,7 @@ Quy ước trạng thái:
 
 ## Đang làm (In Progress)
 
-- [~] Chốt `git user.name`/`user.email`, xác nhận Public/Private cho `https://github.com/hieulan9d/AI-REACH` và commit/push bản đầu tiên lên `origin main` *(Chờ người dùng xác nhận)*
+- *(Sẵn sàng chạy kiểm chứng thực tế với link MXH hoặc ảnh/video đầu tiên)*
 
 ---
 
@@ -32,3 +32,4 @@ Quy ước trạng thái:
 - [x] Xây dựng & tích hợp skill `social-research-vault` (9 nền tảng, 2 profile `social-global` & `social-cn`, `yt-dlp`, kho `vault/` chuẩn Git, SQLite FTS5 đa ngôn ngữ, xuất Excel) vào `AI reach` *(Antigravity — 2026-12-20)*
 - [x] Tạo bộ `launchers/*.bat` (gồm `4_them_tai_khoan_gemini.bat`), sửa `brave_gemini.py` loại trừ `social-*` khi xoay vòng, đạt 100% self-test *(Antigravity — 2026-12-20)*
 - [x] Hoàn tất đăng nhập 5 profile Brave (`acc1`, `acc2`, `acc3`, `social-global` [chừa IG/Threads], `social-cn`) *(Người dùng + Antigravity — 2026-12-20)*
+- [x] Cấu hình git local (`hieulan9d`), commit và push 31 file khởi tạo lên `https://github.com/hieulan9d/AI-REACH` (`origin/main`) *(Antigravity — 2026-12-20)*
