@@ -1,0 +1,40 @@
+# Upstream git repo (clone separately on a new machine from Panniantong/agent-reach)
+agent-reach/
+
+# Local rebuildable SQLite FTS5 index & runtime artifacts (auto-rebuilt via `vault_manager.py rebuild-index`)
+.local/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated exports & temporary media downloads (never commit heavy videos/caches)
+exports/
+temp/
+scratch/
+media_cache/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4a
+*.mp3
+*.wav
+
+# NEVER commit browser profiles, sessions, cookies, or secrets
+brave-profiles/
+User Data/
+*cookies*
+*.cookie
+.env
+.env.*
+secrets/
+
+# Python / OS noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
